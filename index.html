@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aatharva Family Dental Care - Premier dental clinic in Vapi with 5.0 star rating. Expert dentist Dr. Uday Patel (MDS) offers painless treatments, Invisalign, dental implants & more. Book now!">
+    <meta name="keywords" content="Dentist in Vapi, Dental Clinic Gujarat, Invisalign Vapi, Best Dentist Vapi, Dental Implants Vapi, Root Canal Treatment, Family Dentist">
+    <title>Aatharva Family Dental Care: Premier Dental Clinic & Best Dentist in Vapi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #202020;
+            background: white;
+            overflow-x: hidden;
+        }
+
+        :root {
+            --primary-blue: #4A90E2;
+            --primary-green: #7ED321;
+            --dark-text: #202020;
+            --light-gray: #F5F5F5;
+            --border-light: rgba(32, 32, 32, 0.08);
+        }
+
+        .sticky-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, rgba(74, 144, 226, 0.05) 0%, rgba(126, 211, 33, 0.05) 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+        }
+
+        .hero-image {
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(74, 144, 226, 0.2);
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .btn-primary {
+            background: var(--primary-blue);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: #3A7BC8;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(74, 144, 226, 0.3);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: white;
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1EBE57;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .service-card {
+            background: white;
+            border: 2px solid var(--border-light);
+            border-radius: 16px;
+            padding: 24px;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            border-color: var(--primary-blue);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(74, 144, 226, 0.15);
+        }
+
+        .review-card {
+            background: white;
+            border: 2px solid var(--border-light);
+            border-radius: 16px;
+            padding: 24px;
+            min-height: 200px;
+        }
+
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .floating-whatsapp:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.5);
+        }
+
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .trust-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            font-weight: 600;
+        }
+
+        .icon-wrapper {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 16px;
+        }
+
+        .icon-blue {
+            background: rgba(74, 144, 226, 0.1);
+            color: var(--primary-blue);
+        }
+
+        .icon-green {
+            background: rgba(126, 211, 33, 0.1);
+            color: var(--primary-green);
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 28px;
+            }
+
+            .hero-section {
+                min-height: auto;
+                padding: 100px 0 60px 0;
+            }
+
+            .floating-whatsapp {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .kuse-branding {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #666;
+            transition: color 0.3s ease;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .kuse-branding:hover {
+            color: var(--primary-blue);
+        }
+
+        .kuse-branding svg {
+            height: 1.2em;
+        }
+    </style>
+</head>
+<body class="smooth-scroll">
+
+    <!-- Sticky Header -->
+    <header class="sticky-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-xl sm:text-2xl font-bold text-[#4A90E2]">Aatharva Dental Care</h1>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="tel:+919727084464" class="btn-primary text-sm sm:text-base px-4 sm:px-6 py-2 sm:py-3">
+                        <span>📞</span>
+                        <span class="hidden sm:inline">Call Now</span>
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=919727084464" class="btn-whatsapp text-sm sm:text-base px-4 sm:px-6 py-2 sm:py-3">
+                        <span>💬</span>
+                        <span class="hidden sm:inline">WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <div class="trust-badge mb-6">
+                        <span>⭐</span>
+                        <span>5.0 Rating | 196 Reviews</span>
+                    </div>
+                    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#202020] mb-6 leading-tight">
+                        Your Trusted Family Dentist in Vapi & Nearby Areas
+                    </h2>
+                    <p class="text-lg sm:text-xl text-gray-600 mb-8">
+                        Advanced, painless, and affordable dental care with modern technology
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="tel:+919727084464" class="btn-primary">
+                            <span>📞</span>
+                            <span>Call Now</span>
+                        </a>
+                        <a href="https://api.whatsapp.com/send?phone=919727084464" class="btn-whatsapp">
+                            <span>💬</span>
+                            <span>Book on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <img src="https://api.kuse.ai/api/folder/v1/file/f73cb6a2c1e5724ba893670de79b4e6a75480338058f5facf96b05c7807dfd51_2701718.jpeg" alt="Modern Dental Clinic Interior" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">About Aatharva Family Dental Care</h2>
+                <p class="section-subtitle">Your partner in achieving and maintaining optimal oral health</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://api.kuse.ai/api/folder/v1/file/11a8691d0de472da74e0843668fc542cf9ea1e2d27af5f0cced1dfec3968a275_2701728.jpeg" alt="Dr. Uday Patel - Expert Dentist" class="rounded-2xl shadow-lg w-full">
+                </div>
+                <div>
+                    <div class="bg-gradient-to-br from-blue-50 to-green-50 rounded-2xl p-8 mb-6">
+                        <h3 class="text-2xl font-bold text-[#202020] mb-4">Meet Dr. Uday Patel (MDS)</h3>
+                        <p class="text-gray-700 mb-4">With over 10 years of specialized experience, Dr. Patel leads our multispecialty dental clinic with a commitment to excellence and patient care.</p>
+                        <div class="flex items-center gap-2 text-[#4A90E2] font-semibold">
+                            <span>✓</span>
+                            <span>MDS Qualified Specialist</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-[#4A90E2] font-semibold mt-2">
+                            <span>✓</span>
+                            <span>10+ Years Experience</span>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <h4 class="text-xl font-bold text-[#202020]">Our Philosophy</h4>
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl">🦷</span>
+                            <div>
+                                <h5 class="font-semibold text-[#202020]">Conservative Dentistry</h5>
+                                <p class="text-gray-600">We prioritize preserving your natural teeth with minimally invasive treatments</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl">⏱️</span>
+                            <div>
+                                <h5 class="font-semibold text-[#202020]">Long-lasting Solutions</h5>
+                                <p class="text-gray-600">Focused on treatments that provide lasting results and value</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-2xl">😊</span>
+                            <div>
+                                <h5 class="font-semibold text-[#202020]">Patient Comfort First</h5>
+                                <p class="text-gray-600">Painless procedures with advanced anesthesia and gentle care</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-[#F5F5F5]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Our Comprehensive Services</h2>
+                <p class="section-subtitle">Advanced dental treatments with transparent pricing</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-blue">
+                        <span>😁</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Invisalign Clear Aligners</h3>
+                    <p class="text-gray-600 mb-4">Invisible braces for a perfect smile without metal wires</p>
+                    <p class="text-2xl font-bold text-[#4A90E2]">₹49,000</p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-green">
+                        <span>🦷</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Dental Implants</h3>
+                    <p class="text-gray-600 mb-4">Permanent tooth replacement that looks and feels natural</p>
+                    <p class="text-2xl font-bold text-[#4A90E2]">₹25,000</p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-blue">
+                        <span>✨</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Full Mouth Rehabilitation</h3>
+                    <p class="text-gray-600 mb-4">Complete smile makeover with comprehensive treatment</p>
+                    <p class="text-lg font-semibold text-[#4A90E2]">Custom Quote</p>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-green">
+                        <span>📸</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Digital X-Ray</h3>
+                    <p class="text-gray-600 mb-4">Advanced imaging for accurate diagnosis</p>
+                    <p class="text-2xl font-bold text-[#4A90E2]">₹600</p>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-blue">
+                        <span>👑</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Fixed Teeth & Crowns</h3>
+                    <p class="text-gray-600 mb-4">Durable ceramic crowns for damaged teeth</p>
+                    <p class="text-2xl font-bold text-[#4A90E2]">₹4,000</p>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-green">
+                        <span>🔧</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Root Canal Treatment</h3>
+                    <p class="text-gray-600 mb-4">Painless RCT to save infected teeth</p>
+                    <p class="text-2xl font-bold text-[#4A90E2]">₹4,000</p>
+                </div>
+
+                <!-- Service Card 7 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-blue">
+                        <span>⚡</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Dental Fillings</h3>
+                    <p class="text-gray-600 mb-4">Tooth-colored fillings for cavities</p>
+                    <p class="text-2xl font-bold text-[#4A90E2]">₹2,000</p>
+                </div>
+
+                <!-- Service Card 8 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-green">
+                        <span>🔬</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Microscopic Dentistry</h3>
+                    <p class="text-gray-600 mb-4">Precision treatment with dental microscope</p>
+                    <p class="text-lg font-semibold text-[#4A90E2]">Available</p>
+                </div>
+
+                <!-- Service Card 9 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-blue">
+                        <span>🦴</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Tooth Extraction</h3>
+                    <p class="text-gray-600 mb-4">Gentle and painless tooth removal</p>
+                    <p class="text-2xl font-bold text-[#4A90E2]">₹400</p>
+                </div>
+
+                <!-- Service Card 10 -->
+                <div class="service-card">
+                    <div class="icon-wrapper icon-green">
+                        <span>💉</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Pain-Free Anesthesia</h3>
+                    <p class="text-gray-600 mb-4">Comfortable numbing for all procedures</p>
+                    <p class="text-2xl font-bold text-[#4A90E2]">₹200</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Why Choose Aatharva Dental Care?</h2>
+                <p class="section-subtitle">Experience the difference in quality dental care</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="icon-wrapper icon-blue mx-auto">
+                        <span>⭐</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">5-Star Rated Clinic</h3>
+                    <p class="text-gray-600">196 verified reviews from satisfied patients</p>
+                </div>
+                <div class="text-center">
+                    <div class="icon-wrapper icon-green mx-auto">
+                        <span>🔬</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Advanced Technology</h3>
+                    <p class="text-gray-600">Digital X-Ray, OPG, and Dental Microscope</p>
+                </div>
+                <div class="text-center">
+                    <div class="icon-wrapper icon-blue mx-auto">
+                        <span>😊</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Pain-Free Treatments</h3>
+                    <p class="text-gray-600">Gentle care with modern anesthesia techniques</p>
+                </div>
+                <div class="text-center">
+                    <div class="icon-wrapper icon-green mx-auto">
+                        <span>👨‍⚕️</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Experienced Specialist</h3>
+                    <p class="text-gray-600">MDS qualified with 10+ years expertise</p>
+                </div>
+                <div class="text-center">
+                    <div class="icon-wrapper icon-blue mx-auto">
+                        <span>💰</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Affordable Pricing</h3>
+                    <p class="text-gray-600">Transparent costs with flexible payment options</p>
+                </div>
+                <div class="text-center">
+                    <div class="icon-wrapper icon-green mx-auto">
+                        <span>✨</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-[#202020] mb-2">Clean Environment</h3>
+                    <p class="text-gray-600">Hygienic and welcoming clinic atmosphere</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-20 bg-[#F5F5F5]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">What Our Patients Say</h2>
+                <p class="section-subtitle">Real experiences from real patients</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="review-card">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-2xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">"Doctor is very kind, staff is very good, good treatment"</p>
+                    <p class="font-semibold text-[#202020]">- Hemali Desai</p>
+                </div>
+                <div class="review-card">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-2xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">"A good experience with doctors and friendly staff"</p>
+                    <p class="font-semibold text-[#202020]">- Pratik Naik</p>
+                </div>
+                <div class="review-card">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-2xl">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">"Clean environment and excellent service"</p>
+                    <p class="font-semibold text-[#202020]">- Singh Priyam Vivekanand</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Advanced Technology & Equipment</h2>
+                <p class="section-subtitle">State-of-the-art tools for precise diagnosis and treatment</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://api.kuse.ai/api/folder/v1/file/ea3475ecdbaf875a97a1fcea7a3974e6b87b761a275e7341076e838a13c33e10_2701731.jpeg" alt="Advanced Dental Technology" class="rounded-2xl shadow-lg w-full">
+                </div>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="icon-wrapper icon-blue">
+                            <span>📸</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-[#202020] mb-2">Digital X-Ray</h3>
+                            <p class="text-gray-600">Low radiation, instant imaging for accurate diagnosis and treatment planning</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="icon-wrapper icon-green">
+                            <span>🔍</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-[#202020] mb-2">OPG Scan</h3>
+                            <p class="text-gray-600">Panoramic imaging for comprehensive view of teeth, jaw, and surrounding structures</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="icon-wrapper icon-blue">
+                            <span>🔬</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-[#202020] mb-2">Dental Operating Microscope</h3>
+                            <p class="text-gray-600">Enhanced precision for complex procedures like root canals and surgical treatments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-blue-50 to-green-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl sm:text-5xl font-bold text-[#202020] mb-6">Book Your Appointment Today</h2>
+            <p class="text-xl text-gray-600 mb-8">Take the first step towards a healthier, brighter smile</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://api.whatsapp.com/send?phone=919727084464" class="btn-whatsapp text-lg px-8 py-4">
+                    <span>💬</span>
+                    <span>WhatsApp Booking</span>
+                </a>
+                <a href="tel:+919727084464" class="btn-primary text-lg px-8 py-4">
+                    <span>📞</span>
+                    <span>Call Now</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Visit Our Clinic</h2>
+                <p class="section-subtitle">Conveniently located to serve Vapi and nearby areas</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <div class="bg-[#F5F5F5] rounded-2xl p-8 mb-6">
+                        <h3 class="text-2xl font-bold text-[#202020] mb-6">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <span class="text-2xl">📍</span>
+                                <div>
+                                    <h4 class="font-semibold text-[#202020] mb-1">Address</h4>
+                                    <p class="text-gray-600">Center Point, 109/110, Ta, Dist, Udvada, Killa-Pardi, Gujarat 396185</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-2xl">📞</span>
+                                <div>
+                                    <h4 class="font-semibold text-[#202020] mb-1">Phone</h4>
+                                    <a href="tel:+919727084464" class="text-[#4A90E2] hover:underline">+91 97270 84464</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-2xl">⏰</span>
+                                <div>
+                                    <h4 class="font-semibold text-[#202020] mb-1">Working Hours</h4>
+                                    <p class="text-gray-600">Monday - Saturday: 10:00 AM onwards</p>
+                                    <p class="text-gray-600">Sunday: Closed</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <span class="text-2xl">🌍</span>
+                                <div>
+                                    <h4 class="font-semibold text-[#202020] mb-1">Service Areas</h4>
+                                    <p class="text-gray-600">Vapi, Udvada, Killa-Pardi, and nearby regions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="bg-[#F5F5F5] rounded-2xl p-4 h-full min-h-[400px]">
+                        <iframe src="https://www.google.com/maps?q=Aatharva+Family+Dental+Care,+Center+Point,+109/110,+Udvada,+Killa-Pardi,+Gujarat+396185&output=embed" width="100%" height="100%" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <a href="https://www.google.com/maps?q=Aatharva+Family+Dental+Care,+Center+Point,+109/110,+Udvada,+Killa-Pardi,+Gujarat+396185" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[#4A90E2] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#3A7BC8] transition-all">
+                            <span>🗺️</span>
+                            <span>Open in Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#202020] text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-[#4A90E2]">Aatharva Dental Care</h3>
+                    <p class="text-gray-300 mb-4">Your trusted partner for comprehensive dental care in Vapi and nearby areas.</p>
+                    <div class="trust-badge bg-white/10">
+                        <span>⭐</span>
+                        <span>5.0 Rating | 196 Reviews</span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-300 hover:text-[#4A90E2] transition-colors">Services</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-[#4A90E2] transition-colors">About Us</a></li>
+                        <li><a href="#technology" class="text-gray-300 hover:text-[#4A90E2] transition-colors">Technology</a></li>
+                        <li><a href="#reviews" class="text-gray-300 hover:text-[#4A90E2] transition-colors">Reviews</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-[#4A90E2] transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-semibold mb-4">Contact Us</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>📞 <a href="tel:+919727084464" class="hover:text-[#4A90E2] transition-colors">+91 97270 84464</a></li>
+                        <li>📍 Center Point, 109/110, Udvada, Killa-Pardi, Gujarat 396185</li>
+                        <li>⏰ Mon-Sat: 10:00 AM onwards</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p class="text-gray-400 text-sm">© 2024 Aatharva Family Dental Care. All rights reserved.</p>
+                <a href="https://kuse.ai" target="_blank" rel="noopener noreferrer" class="kuse-branding">
+                    <span>made with</span>
+                    <svg viewBox="0,0,160,44" xmlns="http://www.w3.org/2000/svg"><path d="m.01,20.65C-.43,8.25,9.3-2.03,22.04.34,34.78,2.72,43.29,8.32,43.29,22.9s-8.66,19.01-22.03,20.3C7.9,44.5.46,33.05.01,20.65z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="m146.76,7.94c8.07,0,13.24,6.15,13.24,14.58v1.39h-20.75c.45,4.05,3.51,7.37,8.57,7.37,2.62,0,5.73-1.05,7.62-2.94l2.67,3.83c-2.67,2.55-6.62,3.88-10.9,3.88-8.07,0-14.08-5.6-14.08-14.08,0-7.76,5.67-14.02,13.63-14.02zm0,4.77c-5.01,0-7.29,3.83-7.57,7.1h15.13c-.11-3.16-2.28-7.1-7.57-7.1z" fill="currentColor"/><path d="m86.64,24.49c0,4.15,2.39,6.84,6.84,6.84,4.4,0,6.84-2.69,6.84-6.84V8.55h5.37v16.33c0,6.7-4.06,11.14-12.21,11.14-8.21,0-12.21-4.5-12.21-11.09V8.55h5.37v15.94zm32.99-16.55c4.49,0,8.06,1.47,10.6,3.86l-2.59,3.81c-2.05-2-5.28-3.08-8.06-3.08-2.88,0-4.84,1.37-4.84,3.32,0,1.91,2.64,2.54,5.81,3.27,4.59,1.08,10.26,2.4,10.26,8.46,0,4.94-3.76,8.41-11.14,8.41-4.98,0-8.94-1.76-11.24-4.11l2.54-4.11c1.86,1.91,5.18,3.67,8.84,3.67,3.91,0,5.57-1.66,5.57-3.62,0-2.3-2.88-2.98-6.21-3.76-4.54-1.08-9.87-2.3-9.87-8.06,0-4.5,4.2-8.06,10.31-8.06zM60.79,20.82,71.44,8.55h6.5L66.46,21.26,78.82,35.44h-6.5l-9.28-11.1-2.25,2.49v8.6h-5.33V8.55h5.33v12.27z" fill="currentColor"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://api.whatsapp.com/send?phone=919727084464" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 0C7.164 0 0 7.164 0 16c0 2.825.738 5.607 2.137 8.059L.051 31.832l8.063-2.114A15.907 15.907 0 0016 32c8.836 0 16-7.164 16-16S24.836 0 16 0zm8.023 22.559c-.345.972-2.04 1.781-2.817 1.895-.748.109-1.717.157-2.773-.174-.64-.2-1.461-.467-2.51-.914-4.396-1.873-7.266-6.314-7.486-6.604-.22-.29-1.794-2.387-1.794-4.552 0-2.165 1.135-3.231 1.538-3.67.403-.44.88-.55 1.174-.55.294 0 .588.003.845.015.27.013.633-.103.99.755.365.877 1.245 3.042 1.354 3.263.109.22.182.478.037.768-.145.29-.218.472-.436.727-.218.254-.458.568-.655.763-.218.218-.445.453-.191.888.254.436 1.13 1.863 2.426 3.017 1.668 1.486 3.075 1.948 3.512 2.166.436.218.69.182.945-.109.254-.29 1.093-1.275 1.384-1.713.29-.436.581-.363.981-.218.4.145 2.542 1.199 2.979 1.417.436.218.726.327.832.509.109.182.109 1.053-.236 2.024z" fill="white"/>
+        </svg>
+    </a>
+
+    <script src="https://cdn.kuse.ai/sdk.prd.js"></script>
+</body>
+</html>
